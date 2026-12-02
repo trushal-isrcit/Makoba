@@ -1,2 +1,2 @@
 console.log("Sorathiya");
-console.log("Trushal!");
+console.log("Trushal");
