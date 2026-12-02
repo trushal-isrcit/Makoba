@@ -1,2 +1,2 @@
-Name = "Trushal";
+Name = "Trushal!";
 console.log(Name);
