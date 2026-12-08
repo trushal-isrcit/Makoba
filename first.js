@@ -1,9 +1,15 @@
-let gamenum = 14;
-let usernum = prompt("Enter your Guess Number:");
-let username = ("trushal");
-while (usernum != gamenum) {
-    usernum = prompt("You entered the wrong number, please try again");
-}
+let prices = [250,645,300,900,50];
 
-console.log("Congratulations " + username + "!, \nYou guessed the correct number: " + gamenum);
+let i = 0;
+
+for (let val of prices) {
+    console.log(`Price at index ${i} is ${val}`);
+    
+    offer = val * 0.10;
+    console.log(`Discount(10%) at index ${i} is ${offer}`);
+
+    prices[i] -= offer;
+    console.log(`Price after discount at index ${i} is ${prices[i]}`);
+    i++;
+}
 
